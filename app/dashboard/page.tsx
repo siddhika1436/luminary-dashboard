@@ -5,7 +5,7 @@ import { HeroTile } from "@/components/cards/HeroTile";
 import { CoursesGrid } from "@/components/cards/CoursesGrid";
 import { ActivityTile } from "@/components/cards/ActivityTile";
 import { StatsTile } from "@/components/cards/StatsTile";
-import { CourseCardSkeleton, ActivitySkeleton, StatsSkeleton } from "@/components/ui/Skeleton";
+import { CourseCardSkeleton, ActivitySkeleton } from "@/components/ui/Skeleton";
 
 function Divider({ label }: { label: string }) {
   return (
